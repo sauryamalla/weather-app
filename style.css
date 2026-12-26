@@ -1,9 +1,9 @@
 body{
-    background-color: #edf3f7;
+    background-color: #080d13;
     margin:0;
 }
 header{
-    background-color: #263b50;
+    background-color: #101820;
     position:sticky;
     top:0px;
     display: flow-root;
@@ -17,34 +17,37 @@ header{
     position: relative;
     top:0px;
 }
-#subhead{
-    text-align:center;
-    font-family:'Times New Roman', Times, serif;
-    font-size: 25px;
-    color:#263b50;
-}
+
 form{
     text-align:center;
-    font-family:Arial, Helvetica, sans-serif;
-    font-size:30px;
+    position:relative;
+    top: 30px;
 }
 input[type ="text"] {
     position:relative;
     bottom: 5px;
     height: 25px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family:Georgia, 'Times New Roman', Times, serif;
     font-size: 25px;
     border-radius: 10px;
     text-align: center;
     
 }
 .container{
-    background-color:white;
-    border:1px solid black;
+    background-color:#18232f;
+    border:1px solid #344454;
     border-radius:15px;
     position: relative;
     top: 40px;
     height:500px;
     width: 800px;
     left:350px;
+}
+.fa-cloud-sun{
+ float:right;
+ color:#38bdf8;
+ position:relative;
+ top:20px;
+ right: 20px;
+ font-size: 30px;
 }
