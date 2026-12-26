@@ -43,11 +43,34 @@ input[type ="text"] {
     width: 800px;
     left:350px;
 }
-.fa-cloud-sun{
+.header{
  float:right;
  color:#38bdf8;
  position:relative;
  top:20px;
  right: 20px;
  font-size: 30px;
+}
+#btn{
+    background-color: transparent;
+    border:none;
+    cursor:pointer;
+}
+.fa-magnifying-glass{
+    color:#38bdf8;
+    font-size:20px;
+    position:relative;
+    bottom:5px;
+}
+.body{
+    color:#38bdf8;
+    font-size: 140px;
+    position:relative;
+    top:120px;
+}
+main{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
