@@ -1,0 +1,32 @@
+body{
+    background-color: lightcyan;
+}
+header{
+    background-color: navy;
+    position:sticky;
+    top:0px;
+    display: flow-root;
+}
+#heading{
+    float:left;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:white;
+}
+#subhead{
+    text-align:center;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+form{
+    text-align:center;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:30px;
+}
+input[type ="text"] {
+    position:relative;
+    bottom: 5px;
+    height: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    
+}
